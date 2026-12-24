@@ -227,7 +227,7 @@ p {
 }
 .happy {
   position: relative;
-  z-index: -2;
+  z-index: 5;
   height: 400px;
 }
 h2 {

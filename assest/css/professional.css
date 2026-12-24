@@ -92,9 +92,11 @@ body {
   top: 0;
   border-radius: 50%;
   background: linear-gradient(145deg,#f1efff,#e9f7ff);
-  z-index: -1;
+  z-index: 0;
 }
 .happy {
+  position: relative;
+  z-index: 2;
   height: 500px;
   width: 100%;
   object-fit: contain;
@@ -267,7 +269,7 @@ body {
   .agency-content { padding-bottom: 38px; }
   .agency-img { grid-template-columns: 1fr; }
   .counter { width: calc(100% - 32px); margin: 20px auto 48px; }
-  .counter1 { padding: 10px 20px; }
+  .counter1 { padding: 16px 20px; }
   .counter-per { padding: 18px 0; }
   .counter-per h2 { font-size: 40px; }
   .service { padding: 58px 0; }
@@ -282,4 +284,213 @@ body {
   .pricing-plans { padding-top: 58px; }
   .inner-hero h1 { font-size: 40px; letter-spacing: -2px; }
   .footer-menu { grid-template-columns: 1fr 1fr; }
+}
+
+/* Homepage section refinements */
+.hero-section::after {
+  content: "";
+  position: absolute;
+  right: 5%;
+  bottom: 45px;
+  width: 160px;
+  height: 160px;
+  border: 1px solid rgba(89,82,214,.12);
+  border-radius: 50%;
+  transform: rotate(18deg);
+  pointer-events: none;
+}
+
+.service-right {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.service-right .col-6 { width: 100%; }
+.service-card { min-height: 238px; }
+.service-card img { background: #f2f1ff; padding: 9px; border-radius: 12px; }
+.service-card p { margin: 0; }
+
+.about us,
+.about-right { padding-top: 18px; }
+.about us .container > .row,
+.about us .row { align-items: center; }
+.about-left { position: relative; }
+.about-left::after {
+  content: "";
+  position: absolute;
+  inset: 22px -18px -18px 22px;
+  border: 1px solid #dad8fa;
+  border-radius: 18px;
+  z-index: -1;
+}
+.about-left img { min-height: 520px; object-fit: cover; }
+.about-feature { margin: 26px 0 8px; }
+.feature-item { min-height: 54px; background: #fff; }
+
+.audit {
+  background:
+    radial-gradient(circle at 85% 20%, rgba(89,82,214,.28), transparent 22%),
+    linear-gradient(135deg, #111827 0%, #171d31 100%);
+}
+.audit > .container { position: relative; z-index: 2; }
+.audit p { text-align: left; font-weight: 700; }
+.audit p span { color: #a9a5ff; }
+.audit-para p { max-width: 760px; color: #cbd5e1 !important; }
+.audit .row { align-items: stretch; }
+.audit input { background: rgba(255,255,255,.06); }
+.audit-btn .btn { background: #5952d6; }
+
+.why-choose-us { background: #fff; }
+.why-choose-us > .container > .row { position: relative; }
+.discovery { padding-right: 28px; }
+.discovery p:first-child { max-width: 560px; }
+.discovery p span { display: inline; }
+.discovery-text { max-width: 560px; margin-bottom: 28px !important; }
+.feature-box { min-height: 118px; margin-bottom: 10px; background: #f8fafc; }
+.feature-box h4 { margin: 4px 0 5px; }
+.feature-box p { font-size: 14px !important; line-height: 1.55; }
+.discovery-img { position: relative; }
+.discovery-img::before {
+  content: "";
+  position: absolute;
+  inset: -16px 16px 16px -16px;
+  border: 1px solid #dfddfb;
+  border-radius: 18px;
+  z-index: -1;
+}
+.choose-btn { width: 100%; margin-top: 30px; }
+.choose-btn .btn { background: #111827; }
+
+.pricing-plans { position: relative; }
+.pricing-title { margin-bottom: 42px; }
+.pricing-title p { max-width: 640px; }
+.pricing-plans .row.justify-center { gap: 16px; }
+.pricing-plans .col-3 { width: calc(33.333% - 12px); }
+.card, .card2 { min-height: 520px; padding: 34px 28px; }
+.card h5, .card2 h5 { letter-spacing: 1.4px; }
+.card h2, .card2 h2 { margin: 20px 0 12px; }
+.card ul, .card2 ul { margin: 24px 0 30px; }
+.card ul li, .card2 ul li { min-height: 32px; line-height: 1.45; }
+.card2 { position: relative; transform: translateY(-14px); border: 1px solid #5952d6; }
+.card2::before {
+  content: "MOST POPULAR";
+  position: absolute;
+  right: 22px;
+  top: 18px;
+  padding: 7px 9px;
+  border-radius: 999px;
+  background: #5952d6;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .8px;
+}
+
+.review { background: #fff; }
+.review > .container { padding: 18px 0; }
+.review .row { border: 1px solid #e8ebf2; border-radius: 20px; background: #fafbfe; padding: 34px 20px; }
+.review .content { padding: 30px; }
+.review .content p { max-width: 430px; }
+.review .col-5:last-child { padding: 34px 38px; border-radius: 16px; background: #111827; color: #fff; }
+.review .col-5:last-child > p { color: #dbe1ea; line-height: 1.75; }
+.star-img { margin-bottom: 18px; }
+.review-img { margin-top: 24px; }
+.review-img span { color: #fff; }
+.review-img span:last-child { color: #aab3c2; }
+.arrow-btn { margin-top: 28px; }
+.btn3, .btn4 { background: #fff; border: 1px solid #e8ebf2; }
+
+.consultation {
+  min-height: 330px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 10% 50%, rgba(89,82,214,.24), transparent 20%),
+    linear-gradient(135deg, #111827, #1f2937);
+}
+.consultation .container { position: relative; z-index: 2; }
+.consultation .row { align-items: center; }
+.consultation .content { width: 68%; padding: 40px 50px; }
+.consultation h1 { max-width: 760px; }
+.consultation h1 span { color: #aaa6ff; }
+.consultation p { max-width: 720px; color: #cbd5e1; }
+.consultation-btn { width: 32%; text-align: center; }
+.consultation-btn .btn { background: #5952d6; color: #fff; }
+.consultation-img-left, .consultation-img-right { opacity: .14; }
+
+.blogs { padding: 90px 0; background: #fff; }
+.blogs .blog-title h2 { font-size: 46px; }
+.blog-para p { max-width: 520px; }
+.blog-cards { height: 100%; border: 1px solid #e8ebf2; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(15,23,42,.05); }
+.blog-cards img { width: 100%; height: 190px; object-fit: cover; }
+.blog-cards h3, .blog-cards p { padding-left: 20px; padding-right: 20px; }
+.blog-cards h3 { margin: 18px 0 10px; font-size: 20px; line-height: 1.35; }
+.blog-cards p { padding-bottom: 22px; color: #64748b; }
+
+@media (max-width: 991.99px) {
+  .service-right { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .pricing-plans .col-3 { width: calc(50% - 12px); }
+  .pricing-plans .col-3:last-child { margin: 10px auto 0; }
+  .card2 { transform: none; }
+  .consultation .content { width: 68%; }
+  .consultation-btn { width: 32%; }
+  .blog-cards img { height: 150px; }
+}
+
+/* Keep the statistics strip fully visible at every viewport. */
+.counter {
+  height: auto;
+  min-height: 150px;
+  padding: 28px 24px !important;
+  overflow: hidden;
+}
+.counter > .container,
+.counter .row,
+.counter1 {
+  height: auto;
+}
+.counter1 {
+  margin: 0 !important;
+  align-items: stretch;
+}
+.counter-per {
+  min-height: 94px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.counter-per h2 { margin: 0 0 8px; }
+.counter-per p { margin: 0; }
+
+@media (max-width: 575.99px) {
+  .counter {
+    min-height: 0;
+    padding: 12px 16px !important;
+  }
+  .counter-per {
+    min-height: 112px;
+  }
+  .hero-section::after { display: none; }
+  .service-right { grid-template-columns: 1fr; }
+  .about-left::after { display: none; }
+  .about-left img { min-height: 0; }
+  .audit p { text-align: center; }
+  .audit-para p { text-align: center; }
+  .discovery { padding-right: 0; }
+  .feature-box { min-height: 0; }
+  .pricing-plans .row.justify-center { gap: 20px; }
+  .pricing-plans .col-3 { width: 100%; }
+  .card, .card2 { min-height: 0; }
+  .review .row { padding: 12px; }
+  .review .content { padding: 18px; }
+  .review .col-5:last-child { padding: 24px 20px; }
+  .consultation { min-height: 380px; }
+  .consultation .content { width: 100%; padding: 36px 12px 20px; text-align: center; }
+  .consultation-btn { width: 100%; margin-bottom: 36px; }
+  .consultation-btn .btn { width: 100%; }
+  .blogs { padding: 58px 0; }
+  .blogs .blog-title h2 { font-size: 34px; }
+  .blog-cards img { height: 210px; }
 }
