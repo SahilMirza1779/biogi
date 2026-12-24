@@ -180,7 +180,16 @@ body {
 .service-card img { width: 56px; height: 56px; object-fit: contain; }
 .service-card h3 { width: 100%; font-size: 19px; }
 .service-card p { width: 100%; font-size: 15px; line-height: 1.55; }
-.service-btn1 .btn { padding: 14px 22px; border-radius: 9px; background: #111827; font-size: 14px; }
+.service-btn1 .btn {
+  padding: 14px 22px;
+  border-radius: 9px;
+  background: #111827;
+  color: #ffffff !important;
+  font-size: 14px;
+  font-weight: 700;
+  text-align: center;
+  white-space: nowrap;
+}
 
 .about us,
 .about-right { padding: 10px 0; }
@@ -284,6 +293,124 @@ body {
   .pricing-plans { padding-top: 58px; }
   .inner-hero h1 { font-size: 40px; letter-spacing: -2px; }
   .footer-menu { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 575.99px) {
+  .service {
+    padding: 52px 0;
+  }
+
+  .service > .container > .row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .service-left,
+  .service > .container > .row > .col-5,
+  .service > .container > .row > .col-7 {
+    width: 100% !important;
+    padding: 0;
+  }
+
+  .service-left {
+    text-align: left;
+  }
+
+  .service-left h2 {
+    max-width: 100%;
+    font-size: 34px;
+    line-height: 1.12;
+  }
+
+  .service-left p {
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  .service-btn1 {
+    width: 100%;
+  }
+
+  .service-btn1 .btn {
+    width: 100%;
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #ffffff !important;
+  }
+
+  .service-right {
+    width: 100%;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 14px;
+  }
+
+  .service-right > .col-6 {
+    width: 100% !important;
+    padding: 0;
+  }
+
+  .service-card {
+    width: 100%;
+    min-height: 0;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: flex-start;
+    padding: 22px 20px !important;
+  }
+
+  .service-card img {
+    width: 52px;
+    height: 52px;
+  }
+
+  .service-card h3 {
+    width: 100%;
+    font-size: 20px;
+  }
+
+  .service-card p {
+    width: 100%;
+    font-size: 15px;
+    line-height: 1.58;
+  }
+
+  .detail-card {
+    min-width: 0;
+  }
+
+  .detail-card .card-top {
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .detail-card .tag-badge {
+    max-width: 62%;
+    text-align: right;
+  }
+
+  .detail-card h3 {
+    font-size: 22px;
+  }
+
+  .detail-card p,
+  .spec-list li {
+    font-size: 16px;
+  }
+
+  .card-footer-row {
+    width: 100%;
+  }
+
+  .card-footer-row .btn-sm-grad {
+    display: block;
+  }
 }
 
 /* Homepage section refinements */
